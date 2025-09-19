@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+}
+
+.header{
+    background: slateblue;
+    text-align: left;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    padding: 4px;
+    font-family: sans-serif;
+}
+
+.control-panel{
+    background: lightgray;
+    text-align: right;
+    padding: 4px;
+    font-family: sans-serif;
+    color: black;
+}
+
+.logo{
+    color: rgb(219, 186, 125);
+    font-family: "Lucida Console", "Courier New", monospace;
+    font-variant: small-caps;
+   font-size: 1.5rem;
+}
+.languages{
+    background: white;
+    border: 1px solid gray;
+}
+
+#editor{
+    height: 400px;
+}
+
+.button-container {
+    text-align: right;
+    padding: 4px;
+    background: slateblue;
+}
+
+/* .btn-ide{
+   background-color: slateblue;
+} */
+.output{
+    padding: 4px;
+    border: 2px solid gray;
+    min-height: 100px;
+    width: 100%;
+    resize: none;
+}
